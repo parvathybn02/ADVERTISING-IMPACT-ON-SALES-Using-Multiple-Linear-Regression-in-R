@@ -128,18 +128,6 @@ Sales = β₀ + β₁(TV) + β₂(Radio) + β₃(Newspaper) + β₄(Online)
 * R Documentation
 * ggplot2 Documentation
 
----
-
-## ⭐ Repository Structure (Suggested)
-
-```
-project/
-│── data/
-│     └── dataset.csv
-│── scripts/
-│     └── analysis.R
-│── README.md
-```
 
 ---
 
